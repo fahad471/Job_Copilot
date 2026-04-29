@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Job Application Copilot",
+  "version": "0.1.0",
+  "description": "Generate, edit, autofill, and track job applications from a browser side panel.",
+  "permissions": ["activeTab", "scripting", "sidePanel", "storage", "tabs"],
+  "host_permissions": ["<all_urls>", "http://localhost:8000/*"],
+  "action": { "default_title": "Open Job Copilot" },
+  "background": { "service_worker": "src/background.js" },
+  "side_panel": { "default_path": "index.html" },
+  "content_scripts": [
+    { "matches": ["<all_urls>"], "js": ["src/content.js"], "run_at": "document_idle" }
+  ]
+}

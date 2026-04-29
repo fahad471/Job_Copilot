@@ -1,0 +1,12 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f7f7f7; color: #111; }
+.panel { padding: 14px; width: 100%; box-sizing: border-box; }
+h1 { font-size: 20px; margin: 0 0 12px; }
+h2 { font-size: 14px; margin: 14px 0 8px; }
+section { background: white; border: 1px solid #ddd; border-radius: 10px; padding: 10px; margin-bottom: 10px; }
+textarea { width: 100%; min-height: 90px; box-sizing: border-box; margin: 6px 0; }
+input { width: 100%; box-sizing: border-box; margin: 5px 0; padding: 7px; }
+button { padding: 7px 10px; margin: 4px 4px 4px 0; cursor: pointer; }
+.preview { background: #fff; border: 1px solid #ccc; padding: 12px; max-height: 420px; overflow: auto; line-height: 1.4; }
+.tabs { margin-bottom: 6px; }
+.field { display: flex; gap: 8px; align-items: center; justify-content: space-between; border-top: 1px solid #eee; padding: 6px 0; }
+.field span { font-size: 12px; }
